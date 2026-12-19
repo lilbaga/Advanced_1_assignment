@@ -16,9 +16,15 @@ func main() {
 	scanner := bufio.NewScanner(os.Stdin)
 
 	for {
-		fmt.Println("=== Main menu ===")
-		fmt.Println("1. Library 2. Shapes 3. Company 4. Bank 0. Exit")
+		fmt.Println("Menu")
+		fmt.Println("Choose one, and write index")
+		fmt.Println("1.Library")
+		fmt.Println("2.Shapes")
+		fmt.Println("3.Company")
+		fmt.Println("4.Bank")
+		fmt.Println("0.Exit")
 		fmt.Print("> ")
+
 		if !scanner.Scan() {
 			return
 		}
@@ -31,12 +37,12 @@ func main() {
 		case "3":
 			company.Run()
 		case "4":
-			bank.Run(scanner)
+			bank.Run()
 		case "0":
-			fmt.Println("Bye!")
+			fmt.Println(" 🖕🏻(-_-)🖕🏻 ")
 			return
 		default:
-			fmt.Println("Unknown option")
+			fmt.Println("I do not have ths option")
 		}
 	}
 }
