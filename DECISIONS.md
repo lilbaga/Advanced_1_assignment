@@ -34,7 +34,6 @@ stays for fast search by ID, and the slice gives the order. The `sort.Slice`
 call would not be needed anymore.
 
 ## 5. Checkpoint
-My reviewer was Aruzhan. They found [what exactly they found, or "no errors"].
-The clearest name in my code was [name], because [why], and the least clear
-was [name], because [why]. After the checkpoint I changed [what you changed]
-in commit "[your commit message]". [If you changed nothing, write why.]
+My reviewer was Aruzhan. She did not find any error, because my project is flawless )).
+The clearest name in my code was in bank task(like GetBalance, PrintHistory), because it can be understanded vey easyly, aas aruzhan said, and the least clear
+was names of shapes, because she could not understand purpose of those names. After the checkpoint I changed nothing, not excepting DECISIONS.md. I did not change code, as could have take time and change another files too. 
