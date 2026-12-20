@@ -37,7 +37,7 @@ func main() {
 		case "3":
 			company.Run()
 		case "4":
-			bank.Run()
+			bank.Run(scanner)
 		case "0":
 			fmt.Println(" 🖕🏻(-_-)🖕🏻 ")
 			return
